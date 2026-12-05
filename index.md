@@ -1,5 +1,5 @@
 ---
-title: Gu Yujie | CISC7204 Semester Project
+title: Gu Yujie
 description: Visitor arrivals and hotel performance in Macao - a reproducible data science project.
 ---
 
@@ -84,4 +84,4 @@ Next I want to turn the report into a two-minute narrative for a reader outside 
 
 ## About this site
 
-This page documents the CISC7204 semester project. It is built with Jekyll and published from the [portfolio repository](https://github.com/yujie212689543/data-science-portfolio); every figure is loaded directly from the project repository, so the images on this page and the images in the analysis are the same files.
+This page documents the CISC7204 semester project. It is built with Jekyll and published from the [project site repository](https://github.com/yujie212689543/cisc7204-semester-project); every figure is loaded directly from the project repository, so the images on this page and the images in the analysis are the same files.
